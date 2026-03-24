@@ -1,0 +1,30 @@
+#!name=BLOCK WECHAT
+#!desc=Description Here
+
+[Rule]
+# ==============================
+# 域名类黑名单（精确域名匹配）
+# ==============================
+DOMAIN,apd-pcdnwxlogin.teg.tencent-cloud.net,REJECT
+DOMAIN,dns.weixin.qq.com.cn,REJECT
+DOMAIN,dldir1.qq.com,REJECT
+DOMAIN,gspe1-ssl.ls.apple.com,REJECT
+DOMAIN,long.weixin.qq.com,REJECT
+DOMAIN,mmecoa.qpic.cn,REJECT
+DOMAIN,minorshort.weixin.qq.com,REJECT
+DOMAIN,short.weixin.qq.com,REJECT
+DOMAIN,weixin.qq.com,REJECT
+DOMAIN,wx.qlogo.cn,REJECT
+DOMAIN,wximg.wxs.qq.com,REJECT
+
+# ==============================
+# IP 类黑名单（精确 IP 匹配）
+# ==============================
+IP-CIDR,101.91.37.18/32,REJECT,no-resolve
+IP-CIDR,101.91.37.36/32,REJECT,no-resolve
+IP-CIDR,112.65.193.154/32,REJECT,no-resolve
+IP-CIDR,112.65.193.165/32,REJECT,no-resolve
+IP-CIDR,180.153.201.124/32,REJECT,no-resolve
+IP-CIDR,221.181.99.18/32,REJECT,no-resolve
+IP-CIDR,221.181.99.47/32,REJECT,no-resolve
+
